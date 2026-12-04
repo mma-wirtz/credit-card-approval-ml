@@ -105,6 +105,10 @@ Abrir marino_marta_tarjetas_credito.ipynb en VS Code o Jupyter Notebook, selecci
 
 ## Reproducibilidad
 
+El proyecto se ha desarrollado y ejecutado utilizando Python 3.14.4 y scikit-learn 1.9.1.
+
+Se recomienda utilizar la misma versión de Python para garantizar la compatibilidad con las dependencias especificadas en requirements.txt.
+
 El proyecto utiliza random_state=42 en las operaciones aleatorias.
 
 El preprocesamiento, el entrenamiento y la optimización del umbral se realizan exclusivamente sobre los datos de entrenamiento.
